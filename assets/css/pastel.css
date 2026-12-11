@@ -1,0 +1,125 @@
+/* 쿼카 파스텔 (개념 C) 오버라이드 — main.css 뒤에 로드됨.
+   되돌리려면 이 파일 링크만 head.html에서 빼면 됩니다. */
+body {
+  background: linear-gradient(180deg, #dff2fd 0, #fdf6ec 340px) !important;
+  background-attachment: fixed !important;
+  color: #3d3630 !important;
+  font-family: "Pretendard Variable", Pretendard, -apple-system, "Segoe UI", sans-serif !important;
+}
+a { color: #e56b8a; }
+a:hover { color: #ff9fb2; }
+
+/* 제목/로고 — Jua */
+h1, h2, h3, .author-name, .post-title, .page-title, .site-title {
+  font-family: "Jua", "Pretendard Variable", sans-serif !important;
+  color: #4a3f35 !important;
+  font-weight: 400 !important;
+}
+.post-title a, .page-title { color: #4a3f35 !important; }
+
+/* 사이드바 — 따뜻한 크림 */
+.sidebar {
+  background: #fff6e8 !important;
+  color: #3d3630 !important;
+}
+.sidebar .author-name { color: #4a3f35 !important; }
+.sidebar .contact-title { color: #e56b8a !important; }
+.sidebar .contact ul li a { color: #e56b8a !important; }
+.sidebar .copyright p { color: #8a7d70 !important; }
+
+/* 글 카드 — 22px 라운드, 흰 배경 */
+.post, article.post {
+  background: #fff !important;
+  border-radius: 22px !important;
+  box-shadow: 0 6px 20px rgba(120, 90, 40, .09) !important;
+  padding: 24px 28px !important;
+  margin-bottom: 24px !important;
+  border: none !important;
+}
+.post-thumbnail { border-radius: 16px !important; }
+
+/* 글 본문 — 26px 라운드, 최대 880px */
+.article-page, .wrap-content, .page-content {
+  background: #fff !important;
+  border-radius: 26px !important;
+  box-shadow: 0 6px 20px rgba(120, 90, 40, .09) !important;
+  max-width: 880px !important;
+  margin: 0 auto !important;
+}
+.wrap-content { padding: 32px 36px !important; }
+
+/* 태그 — 알약형 핑크 */
+.page-tag .tag, .tag {
+  background: #ffe9ef !important;
+  color: #e56b8a !important;
+  border: none !important;
+  border-radius: 999px !important;
+  padding: 4px 12px !important;
+}
+
+/* 공유 버튼 */
+.page-share a, .copy-link {
+  background: #ffe9ef !important;
+  color: #e56b8a !important;
+  border-radius: 999px !important;
+  padding: 6px 14px !important;
+  margin-right: 6px !important;
+  text-decoration: none !important;
+  font-size: 14px !important;
+}
+.page-share a:hover, .copy-link:hover { background: #ff9fb2 !important; color: #fff !important; }
+
+/* 코드 블록 — 다크 브라운 */
+pre, .highlight pre {
+  background: #3d3630 !important;
+  color: #ffe9c9 !important;
+  border-radius: 16px !important;
+  padding: 18px !important;
+  font-family: "JetBrains Mono", monospace !important;
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+  border: none !important;
+  overflow-x: auto !important;
+}
+pre code, .highlight code {
+  background: transparent !important;
+  color: #ffe9c9 !important;
+  font-family: "JetBrains Mono", monospace !important;
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+  padding: 0 !important;
+}
+/* 인라인 코드 */
+p code, li code, td code {
+  background: #ffe9ef !important;
+  color: #e56b8a !important;
+  border-radius: 6px !important;
+  padding: 2px 6px !important;
+  font-family: "JetBrains Mono", monospace !important;
+}
+/* 코드 복사 버튼 */
+.copy-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff9fb2 !important;
+  color: #fff !important;
+  border: none;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: "Pretendard Variable", sans-serif;
+}
+.copy-btn:hover { background: #e56b8a !important; }
+
+/* 페이지네이션 */
+.pagination a, .pagination span {
+  border-radius: 999px !important;
+}
+.pagination a { color: #e56b8a !important; }
+
+@media (max-width: 768px) {
+  .wrap-content { padding: 24px 20px !important; }
+  .post, article.post { padding: 20px !important; }
+}
