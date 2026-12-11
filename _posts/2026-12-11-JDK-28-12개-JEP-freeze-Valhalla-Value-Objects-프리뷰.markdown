@@ -3,7 +3,6 @@ layout: post
 title:  "[JDK 28] 12개 JEP freeze, Valhalla Value Objects 프리뷰"
 date:   2026-12-11 09:00:00 +0900
 tags: [Java, JDK 28, Valhalla, JEP]
-img: jdk28-thumbnail.svg
 ---
 
 JDK 28이 12월 3일 Rampdown Phase One에 들어가면서 기능 목록이 프리징됐습니다. 이제 새 기능은 안 들어오고, 안정화만 남았어요. 정식 출시는 2027년 3월 9일 예정입니다.
