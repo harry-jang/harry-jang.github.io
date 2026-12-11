@@ -123,3 +123,25 @@ p code, li code, td code {
   .wrap-content { padding: 24px 20px !important; }
   .post, article.post { padding: 20px !important; }
 }
+
+/* PC 사이드바 — 메뉴·최근 글·태그로 채우기 */
+.sidebar { width: 280px !important; padding: 24px 20px !important; overflow-y: auto !important; }
+.content-box { padding-left: 300px !important; }
+.sidebar-nav { display: flex; gap: 8px; margin: 0 0 24px; }
+.sidebar-nav a { flex: 1; text-align: center; background: #ffe9ef; color: #e56b8a !important; border-radius: 999px; padding: 8px 0; font-size: 14px; font-weight: 700; text-decoration: none !important; }
+.sidebar-nav a:hover { background: #ff9fb2 !important; color: #fff !important; }
+.sidebar-section { margin: 0 0 24px; text-align: left; }
+.sidebar-section h3 { font-size: 15px; margin: 0 0 10px; padding-bottom: 8px; border-bottom: 2px solid #ffe9ef; }
+.sidebar-recent ul { list-style: none; margin: 0; padding: 0; }
+.sidebar-recent li { margin-bottom: 10px; }
+.sidebar-recent li a { display: block; font-size: 14px; line-height: 1.45; color: #3d3630 !important; text-decoration: none !important; }
+.sidebar-recent li a:hover { color: #e56b8a !important; }
+.sidebar-recent li span { font-size: 12px; color: #a89a8c; }
+.sidebar-tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.sidebar-tag { background: #fff !important; border: 1px solid #ffd6e0; color: #e56b8a !important; border-radius: 999px; padding: 3px 10px; font-size: 12px; text-decoration: none !important; }
+.sidebar-tag:hover { background: #ffe9ef !important; }
+@media (max-width: 768px) {
+  .sidebar { width: 100% !important; }
+  .content-box { padding-left: 10px !important; }
+  .sidebar-section { display: none; }
+}
