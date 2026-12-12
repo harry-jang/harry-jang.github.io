@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff2fd"/>
+      <stop offset="1" stop-color="#fdf6ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1060" cy="100" r="90" fill="#ffe9ef"/>
+  <circle cx="100" cy="580" r="60" fill="#ffe9ef"/>
+  <circle cx="1120" cy="560" r="40" fill="#ffd6e0" opacity="0.7"/>
+  <!-- typed graph -->
+  <g stroke="#e56b8a" stroke-width="6" fill="none">
+    <path d="M760 250 L900 180"/>
+    <path d="M760 250 L900 330"/>
+    <path d="M900 180 L1040 255"/>
+    <path d="M900 330 L1040 255"/>
+  </g>
+  <g font-family="monospace" font-size="26" text-anchor="middle">
+    <rect x="660" y="205" width="200" height="90" rx="22" fill="#3d3630"/>
+    <text x="760" y="260" fill="#ffe9c9">Agent&lt;I, O&gt;</text>
+    <rect x="810" y="135" width="180" height="90" rx="22" fill="#ffffff"/>
+    <text x="900" y="190" fill="#3d3630">tool loop</text>
+    <rect x="810" y="285" width="180" height="90" rx="22" fill="#ffffff"/>
+    <text x="900" y="340" fill="#3d3630">guardrail</text>
+    <rect x="950" y="210" width="180" height="90" rx="22" fill="#ff9fb2"/>
+    <text x="1040" y="265" fill="#3d3630">approve</text>
+  </g>
+  <text x="760" y="460" font-family="monospace" font-size="28" fill="#8a7f74" text-anchor="middle">// ModelGraphAgent</text>
+  <!-- text -->
+  <text x="80" y="220" font-family="sans-serif" font-size="104" font-weight="bold" fill="#3d3630">Spring AI</text>
+  <text x="84" y="300" font-family="sans-serif" font-size="58" font-weight="bold" fill="#e56b8a">Agent 공개</text>
+  <text x="84" y="370" font-family="sans-serif" font-size="42" fill="#4a3f35">type safety한 그래프로 짜는 에이전트</text>
+  <rect x="80" y="410" width="340" height="10" rx="5" fill="#ff9fb2"/>
+  <text x="84" y="500" font-family="sans-serif" font-size="32" fill="#8a7f74">얼렁뚱땅 쿼카네 개발 블로그</text>
+</svg>
