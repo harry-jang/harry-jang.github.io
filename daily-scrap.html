@@ -1,0 +1,23 @@
+---
+layout: main
+title: 데일리 투자 스크랩
+permalink: /daily-scrap/
+---
+{% assign scraps = site.daily_scrap | sort: 'date' | reverse %}
+<section class="blog-tags">
+  <h1>데일리 투자 스크랩</h1>
+  <p>매일 아침 모은 국내·미국 주식, ETF, 코인, 재테크, 매크로 뉴스 스크랩입니다. 투자 자문이 아니며, 정보 수집 목적의 자동 스크랩입니다.</p>
+  {% assign current_month = "" %}
+  {% for scrap in scraps %}
+    {% assign month = scrap.date | date: '%Y년 %m월' %}
+    {% if month != current_month %}
+      <h2>{{ month }}</h2>
+      {% assign current_month = month %}
+    {% endif %}
+    <div class="tag-list">
+      <span><a href="{{ site.baseurl }}{{ scrap.url }}">{{ scrap.title }}</a></span>
+      <small><span>| {{ scrap.date | date: '%Y-%m-%d' }}</span></small>
+    </div>
+  {% endfor %}
+  {% if scraps.size == 0 %}<p>아직 올라온 스크랩이 없어요.</p>{% endif %}
+</section>
