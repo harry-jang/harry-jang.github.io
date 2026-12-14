@@ -6,27 +6,27 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="675" fill="url(#bg)"/>
-  <circle cx="1060" cy="100" r="90" fill="#ffe9ef"/>
-  <circle cx="100" cy="580" r="60" fill="#ffe9ef"/>
-  <circle cx="1120" cy="560" r="40" fill="#ffd6e0" opacity="0.7"/>
+  <circle cx="1060" cy="100" r="90" fill="#dcf6ec"/>
+  <circle cx="100" cy="580" r="60" fill="#dcf6ec"/>
+  <circle cx="1120" cy="560" r="40" fill="#a8e6cf" opacity="0.7"/>
   <!-- warning graphic -->
   <g text-anchor="middle">
     <rect x="720" y="180" width="340" height="240" rx="22" fill="#3d3630"/>
     <text x="890" y="262" font-family="monospace" font-size="34" fill="#ffe9c9">live information</text>
-    <text x="890" y="322" font-family="monospace" font-size="34" fill="#ff9fb2">JMX → RCE</text>
+    <text x="890" y="322" font-family="monospace" font-size="34" fill="#4fd1a5">JMX → RCE</text>
     <text x="890" y="380" font-family="monospace" font-size="28" fill="#b8a99a">CVE-2026-123885</text>
-    <path d="M890 440 L890 492" stroke="#e56b8a" stroke-width="7" fill="none"/>
-    <path d="M865 472 L890 502 L915 472" stroke="#e56b8a" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M890 440 L890 492" stroke="#0e9f7a" stroke-width="7" fill="none"/>
+    <path d="M865 472 L890 502 L915 472" stroke="#0e9f7a" stroke-width="7" fill="none" stroke-linecap="round"/>
     <rect x="720" y="518" width="340" height="72" rx="22" fill="#ffffff"/>
     <text x="890" y="565" font-family="monospace" font-size="34" font-weight="bold" fill="#3d3630">update to 5.5.0</text>
   </g>
-  <rect x="800" y="116" width="180" height="44" rx="22" fill="#ff9fb2"/>
+  <rect x="800" y="116" width="180" height="44" rx="22" fill="#4fd1a5"/>
   <text x="890" y="146" font-family="sans-serif" font-size="24" font-weight="bold" fill="#3d3630" text-anchor="middle">High severity</text>
   <!-- text -->
   <text x="80" y="200" font-family="sans-serif" font-size="84" font-weight="bold" fill="#3d3630">Spring Tools 5.5</text>
-  <text x="84" y="280" font-family="sans-serif" font-size="52" font-weight="bold" fill="#e56b8a">live information</text>
-  <text x="84" y="348" font-family="sans-serif" font-size="52" font-weight="bold" fill="#e56b8a">RCE, 또</text>
+  <text x="84" y="280" font-family="sans-serif" font-size="52" font-weight="bold" fill="#0e9f7a">live information</text>
+  <text x="84" y="348" font-family="sans-serif" font-size="52" font-weight="bold" fill="#0e9f7a">RCE, 또</text>
   <text x="84" y="420" font-family="sans-serif" font-size="36" fill="#4a3f35">IDE에서 띄운 앱 얘기입니다</text>
-  <rect x="80" y="450" width="340" height="10" rx="5" fill="#ff9fb2"/>
+  <rect x="80" y="450" width="340" height="10" rx="5" fill="#4fd1a5"/>
   <text x="84" y="500" font-family="sans-serif" font-size="32" fill="#8a7f74">얼렁뚱땅 쿼카네 개발 블로그</text>
 </svg>
