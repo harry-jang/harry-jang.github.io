@@ -172,3 +172,11 @@ p code, li code, td code {
   .scrap-card { padding: 18px 20px; }
   .article-page table { display: block; overflow-x: auto; }
 }
+
+/* PC 본문 가운데 정렬 — 오른쪽 여백 쏠림 방지 */
+@media (min-width: 769px) {
+  .content-box { justify-content: center !important; padding: 32px 40px 40px 340px !important; box-sizing: border-box; }
+  .content-box > * { width: min(980px, 100%) !important; margin-left: auto !important; margin-right: auto !important; }
+  .article-page, .wrap-content, .page-content, .scrap-list { max-width: 980px !important; }
+  .post, article.post { max-width: 980px !important; margin-left: auto !important; margin-right: auto !important; }
+}
