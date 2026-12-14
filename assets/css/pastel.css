@@ -145,3 +145,30 @@ p code, li code, td code {
   .content-box { padding-left: 10px !important; }
   .sidebar-section { display: none; }
 }
+
+/* 데일리 투자 스크랩 — 메뉴·목록·본문 정리 */
+.sidebar-nav { flex-wrap: wrap; }
+.sidebar-nav a { flex: 1 1 42%; white-space: nowrap; }
+.scrap-list { max-width: 880px; margin: 0 auto; }
+.scrap-hero { background: #fff; border-radius: 26px; box-shadow: 0 6px 20px rgba(120,90,40,.09); padding: 32px 36px; margin-bottom: 24px; }
+.scrap-hero h1 { margin: 0 0 10px; font-size: 34px; }
+.scrap-hero p { margin: 0; color: #8a7d70; line-height: 1.65; }
+.scrap-month { font-size: 20px; margin: 28px 4px 12px; }
+.scrap-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #fff; border-radius: 22px; box-shadow: 0 6px 20px rgba(120,90,40,.09); padding: 20px 24px; margin-bottom: 14px; text-decoration: none !important; }
+.scrap-card:hover { box-shadow: 0 8px 24px rgba(120,90,40,.14); }
+.scrap-card-title { color: #3d3630; font-weight: 700; line-height: 1.5; }
+.scrap-card:hover .scrap-card-title { color: #e56b8a; }
+.scrap-date { flex: none; background: #ffe9ef; color: #e56b8a; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700; }
+.scrap-empty { background: #fff; border-radius: 22px; padding: 28px; text-align: center; color: #8a7d70; }
+.article-page .page-date span { background: #ffe9ef; color: #e56b8a; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700; }
+.article-page table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 18px 0; font-size: 14px; overflow: hidden; border-radius: 14px; }
+.article-page th { background: #ffe9ef; color: #4a3f35; padding: 10px 12px; text-align: left; }
+.article-page td { padding: 10px 12px; border-top: 1px solid #f3e7dc; }
+.article-page blockquote { background: #fdf6ec; border-left: 4px solid #ff9fb2; border-radius: 0 14px 14px 0; margin: 18px 0; padding: 14px 18px; color: #6b5d4f; }
+.page-footer .page-tag { display: flex; flex-wrap: wrap; gap: 8px; }
+@media (max-width: 768px) {
+  .scrap-hero { padding: 24px 20px; }
+  .scrap-hero h1 { font-size: 28px; }
+  .scrap-card { padding: 18px 20px; }
+  .article-page table { display: block; overflow-x: auto; }
+}
