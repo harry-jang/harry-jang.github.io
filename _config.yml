@@ -32,4 +32,18 @@ plugins:
 paginate: 8
 paginate_path: "/page/:num"
 
+# 데일리 투자 스크랩: _daily_scrap/YYYY-MM-DD.md -> /daily-scrap/YYYY-MM-DD/
+# 일반 글(_posts)과 분리된 컬렉션이라 홈 목록·최근 글·태그에는 섞이지 않습니다.
+collections:
+  daily_scrap:
+    output: true
+    permalink: /daily-scrap/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: daily_scrap
+    values:
+      layout: daily-scrap
+
 exclude: ["node_modules", "gulpfile.js", "package.json", "yarn.lock"]
