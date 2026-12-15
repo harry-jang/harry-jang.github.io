@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff2fd"/>
+      <stop offset="1" stop-color="#fdf6ec"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="1060" cy="100" r="90" fill="#dcf6ec"/>
+  <circle cx="100" cy="580" r="60" fill="#dcf6ec"/>
+  <circle cx="1120" cy="560" r="40" fill="#4fd1a5" opacity="0.35"/>
+  <!-- code graphic -->
+  <g>
+    <rect x="680" y="170" width="430" height="300" rx="22" fill="#3d3630"/>
+    <text x="720" y="240" font-family="monospace" font-size="30" fill="#ffe9c9">while (source</text>
+    <text x="720" y="292" font-family="monospace" font-size="30" fill="#ffe9c9">    .receiveNext()) {</text>
+    <text x="720" y="344" font-family="monospace" font-size="30" fill="#4fd1a5">  item = source.next();</text>
+    <text x="720" y="396" font-family="monospace" font-size="30" fill="#b8a99a">  // process item</text>
+    <text x="720" y="448" font-family="monospace" font-size="30" fill="#ffe9c9">}</text>
+    <rect x="680" y="500" width="430" height="72" rx="22" fill="#ffffff"/>
+    <text x="895" y="547" font-family="monospace" font-size="32" font-weight="bold" fill="#0e9f7a" text-anchor="middle">push 말고 pull</text>
+  </g>
+  <rect x="790" y="104" width="210" height="44" rx="22" fill="#4fd1a5"/>
+  <text x="895" y="134" font-family="sans-serif" font-size="24" font-weight="bold" fill="#3d3630" text-anchor="middle">0.8.0 공개</text>
+  <!-- text -->
+  <text x="80" y="210" font-family="sans-serif" font-size="76" font-weight="bold" fill="#3d3630">stream-source</text>
+  <text x="84" y="292" font-family="sans-serif" font-size="50" font-weight="bold" fill="#0e9f7a">virtual thread용</text>
+  <text x="84" y="360" font-family="sans-serif" font-size="50" font-weight="bold" fill="#0e9f7a">스트리밍</text>
+  <text x="84" y="430" font-family="sans-serif" font-size="34" fill="#4a3f35">SSE · LLM token · MCP 응답</text>
+  <rect x="80" y="458" width="340" height="10" rx="5" fill="#4fd1a5"/>
+  <text x="84" y="508" font-family="sans-serif" font-size="32" fill="#8a7f74">얼렁뚱땅 쿼카네 개발 블로그</text>
+</svg>
