@@ -1,0 +1,39 @@
+---
+layout: post
+title: "[Jakarta EE] 12, 내년 봄으로"
+date: 2026-12-20 09:00:00 +0900
+tags: [Jakarta EE, Java, Eclipse]
+img: 2026-12-20-jakarta-ee-12-thumbnail.svg
+---
+
+Jakarta EE 12, 올해 안에 안 나옵니다. Core Profile 일정이 12월에서 2027년 2월 15일로 밀렸습니다. Eclipse Foundation의 Ivar Grimstad가 주간 블로그에서 직접 알린 내용입니다.
+
+## 새 일정
+
+| 프로파일 | 일정 |
+|---|---|
+| Core Profile | 2027년 2월 15일 |
+| Web Profile | 2027년 3월 31일 |
+| Platform | 2027년 5월 15일 |
+
+Core Profile이 제일 가벼운 프로파일이라 먼저 나오는 순서인데, 그 첫 단추부터 내년으로 넘어갔습니다. 나머지 두 일정은 일단 그대로입니다.
+
+## 왜 밀렸나
+
+스펙 대부분은 진도가 괜찮다고 합니다. Jakarta RESTful Web Services 5.0도 속도가 붙었고요.
+
+문제는 구현 쪽입니다. Eclipse Jersey에 요즘 활동이 거의 없는데, Jersey는 GlassFish가 쓰는 REST 구현체입니다. 이대로면 GlassFish가 Core Profile의 ratifying implementation, 그러니까 스펙을 확정하는 기준 구현체가 되기 어렵다는 게 Grimstad의 얘기입니다. 관심 있는 사람은 메일링 리스트에 붙어달라고까지 했으니, 상황이 가볍지는 않아 보입니다.
+
+스펙 문서는 다 됐는데 그걸 실제로 돌려서 검증할 구현체가 비는, 표준 작업에서 제일 답답한 구간입니다.
+
+## 실무에서는
+
+Jakarta EE 12를 baseline으로 잡고 내년 초 마이그레이션을 계획 중이었다면 일정부터 다시 봐야 합니다.
+
+- Core Profile만 쓰는 가벼운 서비스도 2월 중순 이후에야 스펙이 확정됩니다. 그 뒤에 앱서버 인증까지 기다리면 실제 적용은 더 뒤입니다.
+- Web Profile, Platform까지 쓰는 쪽은 3월 말, 5월 중순이 기준입니다. 상반기 로드맵에 넣었다면 빠듯합니다.
+- 급하지 않다면 지금 쓰는 버전에서 패치만 따라가면서, 2월에 Core Profile이 실제로 나오는지 보고 판단하는 게 안전합니다. 한 번 밀린 일정은 또 밀릴 수 있으니까요.
+
+Spring 쪽은 12월에도 릴리스가 줄줄이 나왔는데, Jakarta EE는 내년 봄까지 기다려야 하는 그림입니다. 표준의 속도와 프레임워크의 속도가 갈리는 건 어제오늘 일이 아니지만, 이번엔 그 간격이 일정표로 딱 보입니다.
+
+출처: [Hashtag Jakarta EE #363](https://blogs.eclipse.org/post/ivar-grimstad/hashtag-jakarta-ee-363), [InfoQ Java News Roundup](https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
