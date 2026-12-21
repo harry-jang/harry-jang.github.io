@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AI] 다음 Opus, pretraining 연구 차단"
+title: "[AI] Opus, pretraining 연구 차단"
 date: 2026-12-21 09:00:00 +0900
 tags: [AI, Anthropic, Claude, Opus]
 img: 2026-12-21-anthropic-opus-pretraining-thumbnail.svg
