@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[AI] ETH 반증, 아직 claim"
+title: "[AI] OpenAI·Anthropic, ETH 반증 주장"
 date: 2026-12-22
 categories: [ai]
 tags: [AI, ETH, 3SAT, Lean]
