@@ -4,7 +4,7 @@ title: "[AI] OpenAI·Anthropic, ETH 반증 주장"
 date: 2026-12-22
 categories: [ai]
 tags: [AI, ETH, 3SAT, Lean]
-img: assets/img/2026-12-22-eth-refutation-thumbnail.svg
+img: 2026-12-22-eth-refutation-thumbnail.svg
 ---
 
 27년 된 지수 시간 가설(Exponential Time Hypothesis, ETH)이 깨졌다는 주장이 나왔습니다. OpenAI와 Anthropic 내부 모델이 각각 찾았다고 합니다.
