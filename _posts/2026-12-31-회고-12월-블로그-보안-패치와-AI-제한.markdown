@@ -1,0 +1,48 @@
+---
+layout: post
+title: "[회고] 12월 블로그, 보안 패치와 AI 제한"
+date: 2026-12-31 18:30:00 +0900
+tags: [회고, Java, Spring, AI, 보안]
+img: 2026-12-31-year-end-retrospective-thumbnail.svg
+---
+
+12월 31일입니다. 오늘은 새 소식 대신, 12월 14일부터 이 블로그에 올린 글 14편을 한 번 묶어보려고 합니다. 모아놓고 보니 주제가 크게 세 갈래로 갈리더군요. 보안 패치, AI 모델과 에이전트의 경계, 그리고 Java/Spring 생태계 일정입니다.
+
+## 보안 패치가 몰린 12월
+
+연말이라고 조용하지 않았습니다. 오히려 패치 소식이 계속 이어졌어요.
+
+- [Spring Tools 5.5 live information RCE](https://harry-jang.github.io/Spring-Tools-5.5-live-information-RCE/) — 개발 도구 쪽에서 또 원격 코드 실행 이슈가 나왔습니다.
+- [Keycloak 인증 우회, 26.8.3으로](https://harry-jang.github.io/Keycloak-인증-우회-2683으로/) — 인증 서버는 패치 미루는 순간 바로 사고로 이어지는 영역이라 버전부터 확인하게 됩니다.
+- [Calif가 공개한 Java4Shell, JDK Base64 취약점](https://harry-jang.github.io/Calif-공개-Java4Shell-JDK-Base64-취약점/) — 크리스마스에 JDK 취약점 공개라니, 타이밍도 참 얄궂었습니다.
+- [JFrog가 공개한 skills.sh 악성 스킬 약 1만 개](https://harry-jang.github.io/JFrog-공개-skills-sh-악성-스킬-약-1만-개/) — 에이전트 스킬 생태계가 커지는 만큼 공급망 공격 표면도 같이 커지고 있습니다.
+- [Akamai WAF 구조, 엣지에서 오리진까지](https://harry-jang.github.io/Akamai-WAF-구조-엣지에서-오리진까지/) — 어제는 패치가 아니라 구조 정리로, 요청이 어디서 검사받는지를 잡아뒀습니다.
+
+한 줄로 줄이면, 새 기능보다 패치 속도가 실무를 좌우한 달이었습니다. 쓰는 라이브러리와 도구의 버전을 얼마나 빨리 올릴 수 있는지가 곧 대응 능력이더군요.
+
+## AI 모델·에이전트의 경계
+
+AI 쪽 글은 성능 자랑보다 "어디까지 허용할 것인가"에 관심이 옮겨간 흐름이었습니다.
+
+- [네이버 버드 vs 모두의 AI](https://harry-jang.github.io/네이버-버드-vs-모두의-AI/) — 국내 서비스끼리 비교해본 글입니다.
+- [Google ADK 2.0, 에이전트 graph](https://harry-jang.github.io/Google-ADK-20-에이전트-graph/) — 에이전트를 그래프로 조립하는 방식이 프레임워크 차원에서 정리되고 있습니다.
+- [Opus, pretraining 연구 차단](https://harry-jang.github.io/다음-Opus-pretraining-연구-차단/) — 모델이 연구 자체를 돕는 범위를 어디서 끊을 것인가의 문제였습니다.
+- [OpenAI·Anthropic, 지수 시간 가설 반증 주장](https://harry-jang.github.io/ETH-반증-아직-claim/) — 아직 검증 중인 주장이라, 결론보다 검증 과정을 지켜보는 쪽이 맞겠습니다.
+- [Anthropic Claude 5.6 제한, NVIDIA·머스크 비판](https://harry-jang.github.io/Anthropic-Claude-56-제한-NVIDIA-머스크-비판/) — 제한 정책을 두고 업계 안에서도 의견이 갈렸습니다.
+- [카카오 하츠, 비공개 베타 시작](https://harry-jang.github.io/카카오-하츠-비공개-베타-시작/) — 개인 비서형 에이전트가 국내에서도 베타를 시작했습니다.
+
+모델 성능 경쟁에서 사용 범위와 제한 설계로 관심이 옮겨가는 중입니다. 백엔드 개발자 입장에서는 에이전트에게 어떤 도구를 쥐여주고, 어디서 승인을 받을지가 설계 포인트가 되겠네요.
+
+## Java/Spring 생태계 일정
+
+- [stream-source, virtual thread용 스트리밍](https://harry-jang.github.io/stream-source-virtual-thread-스트리밍/) — virtual thread 시대에 맞는 스트리밍 라이브러리 소개였습니다.
+- [Spring Boot 4.0 OSS 종료 D-14](https://harry-jang.github.io/Spring-Boot-40-OSS-종료-D-14/) — 그 D-14가 바로 오늘, 12월 31일입니다. 4.0에 머물러 있는 프로젝트는 이제 이동 계획을 세워야 합니다.
+- [Jakarta EE 12, 내년 봄으로](https://harry-jang.github.io/Jakarta-EE-12-내년-봄으로/) — Core Profile이 내년 2월 15일 일정으로 잡혀 있습니다.
+
+내년 봄 Jakarta EE 12와 Spring Boot 4.x 이동이 숙제로 남았습니다.
+
+## 마무리
+
+2027년에 챙길 것은 세 가지로 정리됩니다. Spring Boot 4.x 이동, 에이전트 도구 보안, Jakarta EE 12 일정. 보안 패치는 어차피 계속 오겠지만, 버전을 올리는 속도를 미리 갖춰두면 덜 흔들릴 겁니다.
+
+이 글에서 언급한 기존 글들은 각 항목의 링크에서 바로 읽을 수 있고, 이 블로그의 [전체 글 목록](https://harry-jang.github.io/)에서도 확인할 수 있습니다. 한 해 수고 많으셨습니다. 내년에도 꾸준히 올려보겠습니다.
